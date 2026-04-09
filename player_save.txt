@@ -1,0 +1,12 @@
+Hero
+10
+120
+1947.8722
+596.2739
+213
+82
+140
+35
+null
+ITEM;HealingPotion;3
+FLAG;Quest1Finished
